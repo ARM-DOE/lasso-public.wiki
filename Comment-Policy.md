@@ -1,0 +1,5 @@
+The Atmospheric Radiation Measurement (ARM) user facility welcomes comments on our website, blog, and our social media sites such as Github, Facebook, Flickr, and YouTube. Comments are welcome at any time; however, responses to comments will generally occur during regular business hours Monday through Friday.
+
+ARM reserves the right to remove comments or wall posts that contain vulgar language or offensive remarks. We also reserve the right to delete comments that contain “spam;” include links to other sites; are clearly off-topic; advocate illegal activity; promote particular services, products, or political organizations; infringe on copyrights or trademarks; or are outdated.
+
+Questions or comments that ARM receives may be rewritten or combined with similar questions and added to the Frequently Asked Questions page. If you have any questions concerning the operation of this online moderated discussion, please contact us at www@arm.gov.
