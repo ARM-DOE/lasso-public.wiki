@@ -1,3 +1,0 @@
-The US Department of Energy's [Atmospheric Radiation Measurement](https://www.arm.gov/) (ARM) facility has developed the Large-eddy simulation (LES) ARM Symbiotic Simulation and Observation (LASSO) workflow, which uses high-resolution modeling to add value to ARM's suite of atmospheric and land measurements. More information about LASSO can be found at [https://www.arm.gov/capabilities/modeling/lasso](https://www.arm.gov/capabilities/modeling/lasso).
-
-The Github lasso-public repository is currently a placeholder for where the LASSO code will be shared. Also, the issues capability is being used as a community discussion forum.
